@@ -64,5 +64,7 @@ Limits of personalization:
 >The idea that different students can proceed on their own pace has great appeal to school leaders and makes sense to parents. What is sometimes not appreciated is how that design decision sometimes has unintended consequences. Continuing with Cognitive Tutor as an example, schools are told that it’s easy to use as student can automatically move on to the next topic. (Inside ASSISTments, they cannot do so). If you visit one of these computer labs, you will notice that some students are on Chapter 23 while others are still on Chapter 5, while back in the classroom the students are on Chapter 10. This has the potential to create a disconnect in what is being done on the computer and what is being done in the classroom. 
 
 Teachers should be involved in the process of developing and assigning content. They should be able to drive the system, as opposed to some user model or embedded logic. Allowing teachers to be involved with the decision-making process does not mean that the program is no longer adaptive, but just that the educator can choose how adaptive the program is.
+_Are there indicators that some educators are better at interacting with the adaptive system than others? I wonder what identifiable features may exist that could allow us to distinguish between different types of users of ASSISments._
+
 
  
