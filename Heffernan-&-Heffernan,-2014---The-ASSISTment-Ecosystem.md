@@ -1,6 +1,6 @@
 # The ASSISTments Ecosystem: Building a Platform that Brings Scientists and Teachers Together for Minimally Invasive Research on Human Learning and Teaching
 
-Citation:
+[Paper ](https://www.researchgate.net/publication/266378101_The_ASSISTments_Ecosystem_Building_a_Platform_that_Brings_Scientists_and_Teachers_Together_for_Minimally_Invasive_Research_on_Human_Learning_and_Teaching)
 
 # Overview
 **Description of Program:** ASSISTments
