@@ -4,11 +4,14 @@
 
 # Overview
 **Description of Program:** ASSISTments
-* mission statement for ASSISTments is “To improve education through scientific research while not compromising student learning time.”
+
+**Mission Statement** for ASSISTments is “To improve education through scientific research while not compromising student learning time.”
+
 * "The word “ASSISTments” blends tutoring “assistance” with “assessment” reporting to teachers and students."
 * mostly used for Math, but has other content
 * allows teachers to host their own content or utilize content within the program
-**Purpose of Paper:**Review lessons from the development of assessments:
+
+**Purpose of Paper:** Review lessons from the development of assessments:
 
 # ASSITSments & AI
 ASSISTments is based on (but not limited to) the model-tracing paradigm: 
