@@ -15,6 +15,7 @@ _ I would love to know more about the specifics of these parameters. For example
 ## Performance Factors Analysis
 ### Starting Point: LFA model
 * LFA is based on a Rasch Model which is a derivative of IRT models 
+![LFA Equations](https://github.com/kirkvanacore/CS568/issues/1#issue-919311165)
 
 
 
