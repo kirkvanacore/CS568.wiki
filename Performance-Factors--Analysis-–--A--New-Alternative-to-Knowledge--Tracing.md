@@ -1,10 +1,10 @@
 Link
 
-# Overview
+## Overview
 
 
 
-# Problem
+## Problem
 * Two types of models for learning Knowledge Complements (KC): one that drives the adaptive functionality is adaptive tutoring systems (ie knowledge tracing KT models) and another that is applied post hoc to educational data sets to determine learning factors (Learning Factors Analysis - LFA)
 * **LFA** captures 3 parameters: (1) subject ability, (2) easiness, (3) rate
 _ I would love to know more about the specifics of these parameters. For example, How are each component determined? Is "easiness" a fixed parameter for each KC or is does it vary by both student and item? _
@@ -12,7 +12,10 @@ _ I would love to know more about the specifics of these parameters. For example
 
 **Solution:** Performance Factors Analysis - A combination of the two Models (KC + LKA)
 
-# Performance Factors Analysis
+## Performance Factors Analysis
+### Starting Point: LFA model
 * LFA is based on a Rasch Model which is a derivative of IRT models 
+
+
 
 
