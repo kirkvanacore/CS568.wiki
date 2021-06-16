@@ -31,8 +31,36 @@ p(m) is the probability of mastery of all KC in the problem. First, you must con
 ### Adaptation: PLA model
 The PLA model adapts the LFA model by incorporating previous successes and failures on items related to the KC. It also drops the alpha because this is generally not calculated prior to model implementation in engineering situations. These adaptations allow for the PLA to meet the need os knowledge tracing in a development environment.
 
+_PLA is essentially a logistic regression_
+
 ![PLA Equations](https://user-images.githubusercontent.com/55771791/122153897-21b9cf00-ce21-11eb-9827-055a776db3e1.png)
 * s --> success on item for individual i on j KC
 * gamma --> weight associated with success _difference in log-likelihood of mastery associated with getting item right (?)_
 * f --> failure on item for individual i on j KC
 * rho --> weight associated with failure _difference in log-likelihood of mastery associated with getting item wrong (?)_
+
+### Evaluation
+PLA's perform comparably to the LFAs, although LFA's tend to outperform the PLA's (lower BIC) in most cases.
+
+_ I'm a little confused about how they fit these models. Do they have an estimate of the individual's mastery of the KCs with an item? What are they regressing the covariates on?_
+
+#### Knowledge Tracing Model
+
+Based on 4 parameters described as follows:
+> To summarize,  L0  is the estimate of the learned state for the first practice, and  T  describes the probability of transition from unlearned to learned  (the learning rate)  after each practice.  G  and  S  are used to set floor  and  ceiling levels  of  performance, and make  the inference from the student's response  history non-deterministic (e.g. if  they get it right,  it could have  been  a guess, and  if  they  get  it  wrong,  it  could have  been  a  slip.) 
+
+LO -> p() the student knew it before
+T -> p() student learned it
+g -> p() of correct guess
+s -> p() incorrect slip
+
+### Evaluation 
+
+PLA outperforms KT models in terms of model fit. The PLA models also seem to perform better when evaluating the impact of an incorrect response on the likelihood of mastery. The KT seems to overcompensate with a decrease in the p(mastery) after an incorrect response which turns out to lower the predictive accuracy of the subsequent response. The reason the authors believe the PLA outperforms KT is that PLA uses a scaled parameter for failure, which allows for a more gradual reaction to errors.
+
+### Conclusion
+advantages of PLA:
+* more usable in engineering environments than FLA
+* better performance to KT
+* assumes that learning is on a continuous scale (unlike KT which assumes a Bernoulli distribution of learning - a discrete probability distribution)
+
