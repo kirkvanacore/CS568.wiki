@@ -48,7 +48,7 @@ Need to learn (or display learning of) one concept before learning the next. Inc
 
 Essentially they piped random numbers through question templates to produce more content that allowed students to display mastery of the underlining content by getting multiple problems correct. Students who get questions wrong get skill builders.
 
-_If a student is labeled as achieving "mastery" after completing a long string of problems, are we sure they have actually mastered the skill? After seeing a certain number of problems, did they just run up the probability on getting 3 in a row right or on getting 3 easier questions or three questions with the same question type? _
+_If a student is labeled as achieving "mastery" after completing a long string of problems, are we sure they have actually mastered the skill? After seeing a certain number of problems, did they just run up the probability on getting 3 in a row right or on getting 3 easier questions or three questions with the same question type?_
 
 >... we created the Automatic Reassessment and Relearning System (ARRS) to do just that (Li et al. 2013). Students are reassessed on a schedule of 7, 14, 28 and 60 days after initial mastery. By spacing out this practice we are looking to see if we can increase student learning. If they failed their reassessment they would be assigned a relearning activity and their spacing schedule would restart.
 
@@ -76,4 +76,4 @@ Teachers should be involved in the process of developing and assigning content. 
 _Are there indicators that some educators are better at interacting with the adaptive system than others? I wonder what identifiable features may exist that could allow us to distinguish between different types of users of ASSISments._
 
 
- 
+ Question for forum: _The paper highlights the limitation of having personalized programs that are disconnected from the teacher's classroom instruction. Do you think that personalized programs have value in K-12 education? If not, why do you think that so many educational technologies claim (and often boast) that they are personalized?_
