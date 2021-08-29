@@ -77,3 +77,5 @@ _Are there indicators that some educators are better at interacting with the ada
 
 
  Question for forum: _The paper highlights the limitation of having personalized programs that are disconnected from the teacher's classroom instruction. Do you think that personalized programs have value in K-12 education? If not, why do you think that so many educational technologies claim (and often boast) that they are personalized?_
+
+_In relation to the Automatic Reassessment and Relearning System (ARRS): Is there a correlation between the number of attempts on the original items and performance on reassessment? I am aware of some research that suggests students who struggle to learn the concept retain and are able to explain concepts better than those who don't struggle. I wonder whether that would make this relationship nonlinear. Students who master quickly may have greater retention than students who only struggle a little, but students who struggle a lot and do master the concepts may retain for longer._
