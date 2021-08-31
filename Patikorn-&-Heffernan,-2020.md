@@ -19,7 +19,7 @@ Teachers can input hints and comments that students can see automatically.
 Comments need to provide the right amount of detail to be effective. Consistency of tone and teaching strategies may also play a role in efficacy.
 Lit review on feedback and hint messages --> inconsistent on how specific feedback should be. Most of the research seems to suggest that too much detail is a bad thing.
 
-*Crowdsourcing Teacher Comments*
+**Crowdsourcing Teacher Comments**
 Efficient, but may not have the same effects compared to when comments were created by experts or by the instructors for their students.
 
 ## TeacherASSIST --> crowdsourcing on-demand assistance
@@ -33,8 +33,8 @@ _Whats there a lot of variance in the quality of teacher-created on-demand assis
 
 ### Types of on-demand assistance
 1. Hints 
-2. Worded Examples
-(originally they had planned to also crowdsource scaffolded questions, but decided not to incorporate them based on teacher feedback.)
+2. Worked Examples
+3. (originally they had planned to also crowdsource scaffolded questions, but decided not to incorporate them based on teacher feedback.)
 
 
 # Notes on experiment
