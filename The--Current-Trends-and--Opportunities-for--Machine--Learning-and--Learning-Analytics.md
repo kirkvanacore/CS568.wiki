@@ -61,7 +61,7 @@ This area is often fought with diffulcties as the information produced by the sy
 Algorithms that are based on learning to label/clasify/predict data from labeled dataset
 
 ## UnSupervioded ML
-Algorithms that detect patterns in the data, that human's ascrib meaning to post hoc.
+Algorithms that detect patterns in the data, that human's ascribe meaning to post hoc.
 
 ## Reinformcemnet Leanring
 Algorithms optimized for certain type of feedback. These algorithms often start with ramon actions and learn from the results of those actions. They learn by exploration.
