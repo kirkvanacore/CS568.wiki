@@ -44,7 +44,7 @@ Succinct definition:
 * Creation of dashboards to display information to students/educators
 
 # Implmentation Challanges
-##Technical 
+## Technical 
 * Choosing data and questions
 * Data interperatability
 * Data Decentrilization
