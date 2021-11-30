@@ -5,6 +5,7 @@ To utilize historical data in A/B testing, the authors build a model to predict 
 
 ## rebar - "remnant-based residualization"
 "predicting experimental subjects outcomes using a model fit to remnant" (remnant - the larger group of subjects who were not in in the randomized samples)
+
 ###Proccess
 1. predict outcome y using remnant
 2. validate model 
