@@ -7,7 +7,7 @@ Carol Forsyth, Caitlin Tenison, Burcu Arslan, of ETS
 
 Learning analytics is about understanding and improving the learning process often through the use of technology to provide targeted instruction to students and detailed information to educators.
 
-## Student Modling 
+## Student Modeling 
 > The focus of student modeling is to capture the affective, behavioral and cognitive components which are important for student learning and complex assessments. 
 
 Student Modeling seeks to understand how students are learning and how they are interacting with the material. This includes work to understand "what a student needs to know to master a topic."
@@ -15,7 +15,7 @@ Student Modeling seeks to understand how students are learning and how they are 
 ## Proficiency Modeling
 >The focus of proficiency modeling is to identify what a student knows at a given point in time to either adapt content or provide instructional feedback to help the student reach their optimal performance (for review see Pelánek, 2017).
 
-Proficiency molding asks the question: how do we know whether a student as learned something and what do we do with that information. 
+Proficiency modeling asks the question: how do we know whether a student as learned something and what do we do with that information. 
 **Common Proficiency Models:**
 * Baysean Knowldeg Tracking
 * Additive Factors Model (based on logistic regression and IRT)
