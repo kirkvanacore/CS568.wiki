@@ -37,7 +37,11 @@ Bocsh used two different methods of feature selection: expert selection and auto
 ## RQ1: AutoML accuracy
 The models produced accuracy that was "slightly over a quarter of the way between random change and perfect accuracy." Bocsh suggests that overfitting is the problem with accuracy.
 
-## RQ2: AutoML accuracy
+## RQ2: Compare TSFRESH, Featuretools, and expert models 
+> Results across feature types also matched patterns in the one-feature AUCs: TSFRESH features were best, followed by expert-engineered, followed by Featuretools.
+
+## RQ3: AutoML interoperability
+Limited based on experts trying to define features picked by AutoML models.
 
 
 
